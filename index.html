@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keerthi M — AI & Data Science Portfolio</title>
+<style>
+:root{--bg:#fafaf7;--card:#fff;--text:#1b1f2a;--muted:#5d6475;--accent:#4f46e5;--line:#e6e6e0;--chip:#eef0ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1117;--card:#171a23;--text:#eceef5;--muted:#9aa1b5;--accent:#8b88ff;--line:#262a38;--chip:#222542;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1117;--card:#171a23;--text:#eceef5;--muted:#9aa1b5;--accent:#8b88ff;--line:#262a38;--chip:#222542;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav div{max-width:960px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+nav b{font-size:17px}
+nav span a{color:var(--muted);margin-left:18px;font-size:14px}
+nav span a:hover{color:var(--accent)}
+main{max-width:960px;margin:auto;padding:0 20px}
+section{padding:56px 0 8px}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.hero{padding:72px 0 24px}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:640px;font-size:18px;margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;margin:0 10px 10px 0;border:1px solid var(--accent)}
+.btn.p{background:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .sub{color:var(--muted);font-size:13.5px;margin-bottom:10px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.card.big{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips i{font-style:normal;background:var(--chip);color:var(--accent);font-size:12.5px;padding:3px 10px;border-radius:99px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:8px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stats b{display:block;font-size:26px}
+.stats span{color:var(--muted);font-size:13px}
+.skills p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.skills p b{color:var(--text);display:inline-block;min-width:130px}
+footer{max-width:960px;margin:60px auto 0;padding:28px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<nav><div><b>Keerthi M</b><span><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></span></div></nav>
+<main>
+<header class="hero">
+<h2>AI &amp; Data Science · Coimbatore, India</h2>
+<h1>Building AI that is useful, grounded and usable.</h1>
+<p>B.Tech AI &amp; Data Science student with hands-on experience in NLP, RAG systems and machine learning. I work across the full lifecycle: data processing, model integration and clean Python-based interfaces.</p>
+<a class="btn p" href="#projects">View projects</a><a class="btn" href="mailto:keerthiiimanii@gmail.com">Get in touch</a><a class="btn" href="https://github.com/keerthiii-03" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/keerthimanii" target="_blank" rel="noopener">LinkedIn</a>
+<div class="stats">
+<div><b>8.0</b><span>CGPA (B.Tech)</span></div>
+<div><b>5</b><span>Projects built</span></div>
+<div><b>4</b><span>NPTEL certifications</span></div>
+<div><b>2028</b><span>Graduating</span></div>
+</div>
+</header>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card big">
+<h3>EduPot AI — AI-Powered Study Assistant</h3>
+<div class="sub">Full-stack RAG application</div>
+<ul>
+<li>Users upload PDF notes and ask questions answered directly from their own material.</li>
+<li>PDF parsing and chunking pipeline with Sentence Transformers embeddings for semantic search.</li>
+<li>ChromaDB vector store with a separate collection per user to keep notes isolated.</li>
+<li>JWT and bcrypt authentication; grounded answers from a local Ollama LLM, chat history in SQLite.</li>
+</ul>
+<div class="chips"><i>Python</i><i>FastAPI</i><i>React</i><i>Vite</i><i>ChromaDB</i><i>Ollama</i></div>
+</div>
+<div class="card">
+<h3>Voice Bridge AI</h3>
+<div class="sub">AI Bharath Hackathon (AWS supported)</div>
+<ul>
+<li>Real-time voice-based AI communication system using speech recognition and NLP.</li>
+<li>AWS services for scalable, low-latency deployment under concurrent usage.</li>
+<li>Prototyped and demoed in an agile team within the hackathon timeline.</li>
+</ul>
+<div class="chips"><i>Speech</i><i>NLP</i><i>AWS</i></div>
+</div>
+<div class="card">
+<h3>AI Resume Analyser</h3>
+<div class="sub">NLP-based resume review tool</div>
+<ul>
+<li>Evaluates resume content using NLP techniques.</li>
+<li>Interactive Streamlit interface for real-time review.</li>
+</ul>
+<div class="chips"><i>Python</i><i>NLP</i><i>Streamlit</i></div>
+</div>
+<div class="card">
+<h3>AI Job Scam Detector</h3>
+<div class="sub">Fraud classification model</div>
+<ul>
+<li>ML model that detects fraudulent job postings from listing data.</li>
+<li>Processed and analysed listings to classify ads as real or scam.</li>
+</ul>
+<div class="chips"><i>Python</i><i>Machine Learning</i></div>
+</div>
+<div class="card">
+<h3>Sales Data Analysis &amp; Business Insights</h3>
+<div class="sub">Data cleaning and analytics</div>
+<ul>
+<li>Cleaned a real-world sales dataset: missing values, duplicates, inconsistent formatting.</li>
+<li>Profitability metrics and Pareto (80/20) analysis of top products.</li>
+<li>Surfaced cost inefficiencies and pricing issues at product and division level.</li>
+</ul>
+<div class="chips"><i>Pandas</i><i>Matplotlib</i></div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="card skills">
+<p><b>Languages</b>Python, Java, C</p>
+<p><b>AI / ML</b>Machine Learning, NLP, RAG, Text Classification, Model Evaluation</p>
+<p><b>Libraries</b>NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Sentence Transformers, Streamlit, FastAPI, React, Vite</p>
+<p><b>Tools</b>ChromaDB, Ollama, SQLite, JWT, bcrypt, Git &amp; GitHub, VS Code, Google Colab</p>
+</div>
+</section>
+
+<section id="education">
+<h2>Education &amp; Certifications</h2>
+<div class="grid">
+<div class="card">
+<h3>B.Tech, Artificial Intelligence &amp; Data Science</h3>
+<div class="sub">Nehru Institute of Engineering and Technology, Coimbatore · 2024–2028</div>
+<p style="margin:0;color:var(--muted)">CGPA: 8.0 / 10</p>
+</div>
+<div class="card">
+<h3>Certifications</h3>
+<ul>
+<li>Deep Learning — IIT Ropar (NPTEL)</li>
+<li>Introduction to Large Language Models (NPTEL)</li>
+<li>Data Science for Engineers (NPTEL)</li>
+<li>Natural Language Processing (NPTEL)</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<h3>Let’s work together</h3>
+<p style="color:var(--muted);margin:6px 0 14px">Open to internships and campus placement opportunities in AI, ML and data roles.</p>
+<a class="btn p" href="mailto:keerthiiimanii@gmail.com">keerthiiimanii@gmail.com</a>
+<a class="btn" href="tel:+919500121062">+91 95001 21062</a><a class="btn" href="https://github.com/keerthiii-03" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/keerthimanii" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Keerthi M · Coimbatore, India</footer>
+</body>
+</html>
